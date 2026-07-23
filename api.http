@@ -1,0 +1,23 @@
+@baseUrl = http://localhost:8080
+@userId = 1
+
+### Root
+GET {{baseUrl}}/
+
+### Create user
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Luffy",
+  "email": "luffy@example.com"
+}
+
+### List users
+GET {{baseUrl}}/users
+
+### Get user by id
+GET {{baseUrl}}/users/{{userId}}
+
+### Delete user by id
+DELETE {{baseUrl}}/users/{{userId}}
