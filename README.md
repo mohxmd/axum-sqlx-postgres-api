@@ -1,4 +1,4 @@
-# Rust Backend
+# Axum SQLx Postgres API
 
 A small Rust backend API using Axum, SQLx, PostgreSQL, and Docker.
 

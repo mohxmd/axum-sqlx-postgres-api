@@ -16,8 +16,8 @@ RUN apt-get update \
 
 WORKDIR /app
 
-COPY --from=builder /app/target/release/rust_backend /usr/local/bin/rust_backend
+COPY --from=builder /app/target/release/axum_sqlx_postgres_api /usr/local/bin/axum_sqlx_postgres_api
 
 EXPOSE 8080
 
-CMD ["rust_backend"]
+CMD ["axum_sqlx_postgres_api"]

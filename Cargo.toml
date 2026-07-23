@@ -1,5 +1,5 @@
 [package]
-name = "rust_backend"
+name = "axum_sqlx_postgres_api"
 version = "0.1.0"
 edition = "2024"
 
